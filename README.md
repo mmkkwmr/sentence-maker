@@ -8,6 +8,14 @@
 Python
  - テスト済みバージョン：3.10〜3.14
 
+## インストール方法
+
+以下のコマンドでリポジトリを取得します。
+
+```bash
+git clone https://github.com/mmkkwmr/sentence-maker.git
+cd sentence-maker
+
 ## 使い方
 
 標準入力から3~5個の単語を入力して実行します。
