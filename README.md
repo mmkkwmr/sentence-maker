@@ -6,7 +6,7 @@
 ## 必要なソフトウェア
 
 Python
- - テスト済みバージョン：3.10〜3.14
+- テスト済みバージョン：3.10〜3.14
 
 ## インストール方法
 
@@ -15,6 +15,7 @@ Python
 ```bash
 git clone https://github.com/mmkkwmr/sentence-maker.git
 cd sentence-maker
+```
 
 ## 使い方
 
@@ -80,5 +81,5 @@ $ echo "魔法使い 古城 探検 宝石 地図" | ./sentencemaker
 Ubuntu 24.04 LTS
 
 ## ライセンス
- - このソフトウェアパッケージは、3条項BSDライセンスの下、再頒布および使用が許可されます。
- - © 2026 Momoka Kawamura
+- このソフトウェアパッケージは、3条項BSDライセンスの下、再頒布および使用が許可されます。
+- © 2026 Momoka Kawamura
